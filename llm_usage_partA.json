@@ -1,0 +1,64 @@
+{
+  "student_metadata": {
+    "name": "Harsh Gupta",
+    "roll_number": "230093",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-02"
+  },
+  "paper_details": {
+    "title": "NESVM: a Fast Gradient Method for Support Vector Machines",
+    "authors": [
+      "Tianyi Zhou",
+      "Dacheng Tao",
+      "Xindong Wu"
+    ],
+    "source": "arXiv:1008.4000v1",
+    "year": 2010,
+    "main_topic": "Fast optimization methods for primal SVM using Nesterov's accelerated gradient"
+  },
+  "paper_summary": {
+    "problem_addressed": "Traditional SVM solvers are inefficient for large-scale datasets with many samples and high-dimensional features.",
+    "core_contribution": "The paper proposes NESVM, a fast gradient-based solver for primal SVMs using Nesterov's accelerated method with optimal convergence rate O(1/k^2).",
+    "key_ideas": [
+      "Smooth approximation of hinge loss",
+      "Smooth approximation of L1 norm",
+      "Application of Nesterov's accelerated gradient method",
+      "Only two matrix-vector multiplications per iteration",
+      "Homotopy (continuation) method for faster convergence with small smoothing parameter"
+    ],
+    "theoretical_results": {
+      "convergence_rate": "O(1/k^2)",
+      "iteration_complexity": "O(1/sqrt(epsilon))",
+      "per_iteration_cost": "O(n)",
+      "total_time_complexity": "Linear in number of samples per iteration"
+    },
+    "models_supported": [
+      "C-SVM",
+      "LP-SVM",
+      "LS-SVM"
+    ],
+    "experimental_validation": "Compared against LIBSVM, SVM-Light, SVM-Perf, and Pegasos on multiple datasets including census income, indoor scene classification, outdoor classification, event recognition, and scene recognition."
+  },
+  "student_understanding": {
+    "what_i_learned": [
+      "How non-differentiable hinge loss can be converted into a smooth approximation using a prox-function",
+      "How Lipschitz constants determine step size in accelerated gradient methods",
+      "How Nesterov’s method achieves O(1/k^2) convergence",
+      "How continuation (homotopy) helps when small smoothing parameters slow convergence"
+    ],
+    "important_equations": [
+      "Smoothed hinge loss formulation",
+      "Gradient computation using dual variable u",
+      "Update rule: w_{k+1} = (2/(k+3)) z_k + ((k+1)/(k+3)) y_k",
+      "Convergence bound: F_mu(y_k) - F_mu(w*) <= 4L_mu d2(w*) / ((k+1)(k+2))"
+    ],
+    "why_this_paper_is_relevant": "It connects classical SVM optimization with modern accelerated first-order methods and provides theoretical guarantees with practical efficiency."
+  },
+  "student_declaration": {
+    "statement": "I declare that this JSON file represents my understanding of the selected paper and is prepared honestly.",
+    "signature": "Harsh Gupta",
+    "date": "2026-03-02"
+  }
+}
